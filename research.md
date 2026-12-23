@@ -12,4 +12,8 @@ permalink: /research/
 
 ## Preprints
 
+- (with Hailong Dao) **Endomorphism towers of graded powers, syzygies and points in projective space**, [arXiv](https://arxiv.org/abs/2612.25415)
+
+- (with Hailong Dao and Jonathan Montaño) **Formulae for Socles of Powers of Ideals**, Submitted, available upon request
+
 - (with Hailong Dao) **Componentwise Linear Ideals From Sums**, [arXiv](https://arxiv.org/abs/2504.05261)
